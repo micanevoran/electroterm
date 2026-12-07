@@ -174,7 +174,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   height: var(--nav-h);
 }
 .navbar__logo img {
-  height: 8vh;
+  height: 5.4vh;
   padding: 1vh 0;
   width: auto;
 }
@@ -865,14 +865,14 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   margin: 0 auto;
   opacity: 1 !important;
   visibility: visible !important;
-  width: 120px !important;
+  width: 150px !important;
   height: auto !important;
 }
 .footer__brand img,
 .footer__logo img {
   display: block !important;
   width: 100% !important;
-  max-width: 120px !important;
+  max-width: 150px !important;
   height: auto !important;
   opacity: 1 !important;
   visibility: visible !important;
@@ -905,7 +905,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     height: 100px;
   }
   .navbar__logo img {
-    height: 9.5vh;
+    height: 6.3vh;
     padding: 1vh 0;
     width: auto;
   }
@@ -1035,7 +1035,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     height: var(--nav-h); 
   }
   .navbar__logo img {
-    height: 10vh;
+    height: 6.2vh;
     padding: 0.5vh 0;
     margin-left: 3vw;
     width: auto;
@@ -1208,7 +1208,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .footer__logo img {
     max-width: none !important;
     width: auto !important;
-    height: 10vh !important;
+    height: 5.7vh !important;
     margin: 0 !important;
   }
   .footer__brand p {
@@ -1255,7 +1255,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     height: 90px; 
   }
   .navbar__logo img {
-    height: 11vh;
+    height: 7.2vh;
     padding: 1vh 0;
     width: auto;
   }

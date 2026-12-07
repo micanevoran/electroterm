@@ -165,7 +165,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   height: var(--nav-h);
 }
 .navbar__logo img {
-  height: 8vh;
+  height: 5.4vh;
   padding: 1vh 0;
   width: auto;
 }
@@ -456,14 +456,14 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 .footer__logo {
   display: inline-block;
   margin: 0 auto;
-  width: 120px;
+  width: 150px;
   height: auto;
 }
 .footer__brand img,
 .footer__logo img {
   display: block;
   width: 100%;
-  max-width: 120px;
+  max-width: 150px;
   height: auto;
   opacity: 1;
   visibility: visible;
@@ -490,7 +490,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 @media (min-width: 768px) {
   /* Navbar */
   .navbar__inner { height: 100px; }
-  .navbar__logo img { height: 9.5vh; padding: 1vh 0; width: auto; }
+  .navbar__logo img { height: 6.3vh; padding: 1vh 0; width: auto; }
   .navbar__hamburger { width: 52px; height: 52px; gap: 7px; }
   .navbar__hamburger span { width: 34px; height: 2.5px; }
   .navbar__mobile-link { font-size: 1rem; padding: 1.25rem var(--sp-sm); }
@@ -517,7 +517,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     height: var(--nav-h);
   }
   .navbar__logo img {
-    height: 10vh;
+    height: 6.2vh;
     padding: 0.5vh 0;
     margin-left: 3vw;
     width: auto;
@@ -589,7 +589,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .footer__logo img {
     max-width: none;
     width: auto;
-    height: 48px;
+    height: 27px;
     margin: 0;
   }
   .footer__brand p {
@@ -628,7 +628,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 @media (min-width: 1200px) {
   /* Navbar */
   .navbar__inner { padding-right: 5vw; height: 90px; }
-  .navbar__logo img { height: 11vh; padding: 1vh 0; width: auto; }
+  .navbar__logo img { height: 7.2vh; padding: 1vh 0; width: auto; }
   .navbar__link { font-size: 1rem; }
 
   /* Page header — offset matches 90px navbar */
