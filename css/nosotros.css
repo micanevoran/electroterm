@@ -634,3 +634,12 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   /* Page header — offset matches 90px navbar */
   .page-header { padding-top: calc(90px + 1.5rem); }
 }
+
+/* ── Logo largo en el footer ── */
+.footer__logo { width: auto !important; }
+.footer__brand img,
+.footer__logo img { width: auto !important; max-width: 100% !important; height: 30px !important; }
+@media (min-width: 992px) {
+  .footer__brand img,
+  .footer__logo img { height: 38px !important; }
+}

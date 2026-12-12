@@ -1384,3 +1384,12 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 .hero__content > *:nth-child(2) { animation-delay: 0.2s; }
 .hero__content > *:nth-child(3) { animation-delay: 0.3s; }
 .hero__content > *:nth-child(4) { animation-delay: 0.4s; }
+
+/* ── Logo largo en el footer ── */
+.footer__logo { width: auto !important; }
+.footer__brand img,
+.footer__logo img { width: auto !important; max-width: 100% !important; height: 30px !important; }
+@media (min-width: 992px) {
+  .footer__brand img,
+  .footer__logo img { height: 38px !important; }
+}
